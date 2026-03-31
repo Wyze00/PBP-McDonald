@@ -1,0 +1,7 @@
+[submodule "FrontEnd"]
+	path = FrontEnd
+	url = https://github.com/Wyze00/PBP-McDonald-FE
+
+[submodule "BackEnd"]
+	path = BackEnd
+	url = https://github.com/Wyze00/PBP-McDonald-BE
